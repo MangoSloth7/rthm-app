@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — RTHM</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      background: #F5EFE4;
+      color: #171717;
+      line-height: 1.7;
+      padding: 0 16px 64px;
+    }
+
+    header {
+      background: #1E3A5F;
+      color: #F5EFE4;
+      padding: 48px 24px 40px;
+      text-align: center;
+      margin: 0 -16px 48px;
+    }
+
+    header h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.5px; }
+    header p  { margin-top: 8px; font-size: 0.9rem; opacity: 0.7; }
+
+    .container { max-width: 720px; margin: 0 auto; }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #1E3A5F;
+      margin: 40px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid #D4C9B5;
+    }
+
+    p  { margin-bottom: 12px; font-size: 0.95rem; color: #3A3020; }
+    ul { margin: 8px 0 12px 20px; }
+    li { font-size: 0.95rem; color: #3A3020; margin-bottom: 6px; }
+
+    .pill {
+      display: inline-block;
+      background: #1E3A5F;
+      color: #F5EFE4;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #D4C9B5;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 16px 0;
+    }
+
+    .card p { margin-bottom: 0; }
+
+    a { color: #1E3A5F; }
+
+    footer {
+      margin-top: 56px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: #A0977F;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>RTHM — Privacy Policy</h1>
+  <p>Last updated: 17 June 2026</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <p>RTHM is a personal household and wellness management app built by <strong>Epicolo Games</strong>. Your data is used solely to make the app work. It is never sold, shared with advertisers, or used for profiling.</p>
+  </div>
+
+  <!-- ── 1 ── -->
+  <h2>1. Information We Collect</h2>
+
+  <span class="pill">Account</span>
+  <p>When you create an account we collect your email address and a display name. If you sign in with Apple, we receive only the information Apple passes to us (email and name), which you can choose to hide.</p>
+
+  <span class="pill">Tasks &amp; Routines</span>
+  <p>Task titles, descriptions, scheduled times, categories, locations, notes, and completion status that you enter in the app.</p>
+
+  <span class="pill">Medications</span>
+  <p>Medication names, dosages, frequencies, stock levels, intake logs, and optional prescriber or pharmacy details you choose to record. Prescriber names and prescription numbers are stored encrypted in our database.</p>
+
+  <span class="pill">Family Data</span>
+  <p>If you create or join a family group, your display name and avatar are visible to other members. Shared routines, medications, shopping lists, and recipes are accessible to the family members you authorise.</p>
+
+  <span class="pill">Shopping &amp; Recipes</span>
+  <p>Shopping list items and recipes you create or share within your family group.</p>
+
+  <span class="pill">Device &amp; Usage</span>
+  <p>Push notification tokens (to deliver reminders), timezone setting, and app preferences stored locally on your device. We do not collect analytics, advertising identifiers, or crash reports beyond what is necessary for the app to function.</p>
+
+  <!-- ── 2 ── -->
+  <h2>2. How We Use Your Information</h2>
+  <ul>
+    <li>To display your schedule, medications, and lists inside the app</li>
+    <li>To send local and push notifications for task reminders and medication doses</li>
+    <li>To share data with family members you explicitly invite</li>
+    <li>To calculate medication stock levels and days of supply remaining</li>
+    <li>To sync your data across your devices</li>
+  </ul>
+  <p>We do not use your information for advertising, marketing to third parties, or any automated decision-making that affects you.</p>
+
+  <!-- ── 3 ── -->
+  <h2>3. Data Storage &amp; Security</h2>
+  <p>Your data is stored in a <strong>Supabase</strong>-hosted PostgreSQL database located in the United States. All connections use HTTPS/TLS. Row-Level Security policies are applied to every table, meaning your private data is accessible only to your account and family members you have authorised at the database level — not just the application layer.</p>
+  <p>Medication logs are stored as an append-only audit trail — individual dose records cannot be edited or deleted, which protects the integrity of your intake history.</p>
+  <p>Sensitive fields (prescriber name, prescription number) are encrypted at rest using AES-256 via pgcrypto.</p>
+
+  <!-- ── 4 ── -->
+  <h2>4. Third-Party Services</h2>
+  <ul>
+    <li><strong>Supabase</strong> — database, authentication, and real-time sync. <a href="https://supabase.com/privacy" target="_blank">Privacy Policy</a></li>
+    <li><strong>Expo / Expo Push Notification Service</strong> — delivers push notifications to your device via Apple's APNs. <a href="https://expo.dev/privacy" target="_blank">Privacy Policy</a></li>
+    <li><strong>Apple Sign In</strong> — optional sign-in method; Apple may provide a relay email address to hide your real address. <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple Privacy Policy</a></li>
+  </ul>
+  <p>No other third-party analytics, advertising SDKs, or tracking tools are included in the app.</p>
+
+  <!-- ── 5 ── -->
+  <h2>5. Family Sharing</h2>
+  <p>RTHM includes optional family group features. When you join or create a family:</p>
+  <ul>
+    <li>Your display name and avatar are visible to all family members</li>
+    <li>Routines, medications, shopping lists, and recipes you mark as "shared" are visible to the family</li>
+    <li>Data you keep private is never visible to other family members</li>
+    <li>Administrators can invite and remove members; removing a member revokes their access immediately</li>
+  </ul>
+
+  <!-- ── 6 ── -->
+  <h2>6. Data Retention &amp; Deletion</h2>
+  <p>Your data is retained for as long as your account exists. You can delete your account at any time from the Profile screen. Account deletion triggers a cascade that permanently removes all your personal data — tasks, routines, medications, logs, preferences, and profile information — from our database within 30 days.</p>
+  <p>Data you have contributed to a shared family group (shopping lists, recipes) may remain visible to other family members after your account is deleted, as it is considered family-owned content.</p>
+
+  <!-- ── 7 ── -->
+  <h2>7. Children's Privacy</h2>
+  <p>RTHM is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will delete it promptly.</p>
+
+  <!-- ── 8 ── -->
+  <h2>8. Your Rights</h2>
+  <p>Depending on your location, you may have the right to access, correct, export, or delete your personal data. To exercise any of these rights, contact us at the address below. We will respond within 30 days.</p>
+
+  <!-- ── 9 ── -->
+  <h2>9. Changes to This Policy</h2>
+  <p>We may update this policy from time to time. When we do, we will update the "Last updated" date at the top of this page. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+  <!-- ── 10 ── -->
+  <h2>10. Contact</h2>
+  <div class="card">
+    <p><strong>Epicolo Games</strong><br>
+    Email: <a href="mailto:concetto.mangano@gmail.com">concetto.mangano@gmail.com</a></p>
+  </div>
+
+  <footer>
+    &copy; 2026 Epicolo Games &nbsp;·&nbsp; RTHM
+  </footer>
+
+</div>
+</body>
+</html>
